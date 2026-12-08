@@ -14,6 +14,14 @@
       "sources": [
         "https://raw.githubusercontent.com/yamplum/template/refs/heads/main/assets/frong.png"
       ]
+    },
+    {
+      "name": "lamp",
+      "x": 0,
+      "y": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/yamplum/template/refs/heads/main/assets/lamp.png"
+      ]
     }
   ]
 }
