@@ -9,10 +9,10 @@
   "templates": [
     {
       "name": "frong",
-      "x": 0,
-      "y": 0,
+      "x": 20,
+      "y": 120,
       "sources": [
-        "https://raw.githubusercontent.com/arctisian918/neurotemp/refs/heads/main/osu (3).png"
+        "https://raw.githubusercontent.com/yamplum/template/refs/heads/main/assets/frong.png"
       ]
     }
   ]
