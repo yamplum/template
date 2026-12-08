@@ -1,0 +1,19 @@
+{
+  "faction": "frong",
+  "whitelist": [
+    {
+      "name": "Ludwig Canvas Ally",
+      "url": "https://templates.nagol12344.tech/t/ludwigcamvas.json"
+    }
+  ],
+  "templates": [
+    {
+      "name": "frong",
+      "x": 0,
+      "y": 0,
+      "sources": [
+        "https://raw.githubusercontent.com/arctisian918/neurotemp/refs/heads/main/osu (3).png"
+      ]
+    }
+  ]
+}
